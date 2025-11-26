@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>2 Oyunculu Okçuluk Oyunu</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>2 Kişilik Okçuluk Oyunu</h1>
+
+  <div class="game-wrap">
+    <canvas id="gameCanvas" width="900" height="420"></canvas>
+
+    <div class="hud">
+      <div class="info">
+        <div id="turn">Sıra: Oyuncu 1 (Sol)</div>
+        <div id="timer" style="font-size: 20px; font-weight: bold; color: #d32f2f;">Zaman: 35s</div>
+        <div id="wind">Rüzgar: —</div>
+        <div id="message"></div>
+      </div>
+
+      <div class="controls">
+        <label>Atış Açısı: <span id="angleVal">45</span>°</label>
+        <input id="angle" type="range" min="5" max="85" value="45">
+
+        <label>Güç: <span id="powerVal">60</span></label>
+        <input id="power" type="range" min="10" max="100" value="60">
+
+        <button id="shoot">Atış Yap</button>
+        <button id="restart">Yeniden Başla</button>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    Kontroller: Açıyı ve gücü ayarlayın, sonra "Atış Yap" butonuna basın. Ok birini vurursa o elenir.
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
